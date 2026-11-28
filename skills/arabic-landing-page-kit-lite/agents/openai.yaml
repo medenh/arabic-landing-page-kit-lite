@@ -1,0 +1,6 @@
+interface:
+  display_name: "Arabic Landing Page Kit Lite"
+  short_description: "One Arabic RTL starter with a local enquiry preview"
+  default_prompt: "Use $arabic-landing-page-kit-lite to create an Arabic service landing page from my business brief."
+policy:
+  allow_implicit_invocation: true

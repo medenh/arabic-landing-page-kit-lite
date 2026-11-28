@@ -1,0 +1,36 @@
+{
+  "release": "1.0.0",
+  "date": "2026-11-28",
+  "documentation_primary_language": "en",
+  "documentation_translations": [
+    "ar",
+    "es",
+    "zh-CN"
+  ],
+  "relative_links_checked": 39,
+  "missing_local_links": [],
+  "private_markers_found": [],
+  "full_paid_files_copied": false,
+  "license": "MIT",
+  "paid_product_license_separate": true,
+  "verification": {
+    "python_version": "3.9.6",
+    "generator_regressions_passed": 13,
+    "generator_regressions_total": 13,
+    "skill_frontmatter": "passed",
+    "javascript_syntax": "passed",
+    "browser_wide": {
+      "width": 1280,
+      "horizontal_overflow": false
+    },
+    "browser_narrow": {
+      "width": 390,
+      "horizontal_overflow": false
+    },
+    "form_invalid_inputs_blocked": true,
+    "local_summary_dialog": "passed",
+    "copy_summary": "passed in browser",
+    "text_download": "actual downloaded file content checked",
+    "host_runtime": "No separate Claude Code session or automatic-discovery test was run for this Lite release."
+  }
+}
