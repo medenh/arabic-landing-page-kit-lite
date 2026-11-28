@@ -1,0 +1,7 @@
+Public Lite release 1.0.0 — 28 November 2026
+
+The original Lite code, instructions, examples and documentation in this repository are released under the MIT License. This is a separately authored, limited public edition. Commercial use of these MIT files is permitted under that license; there is no one-user or five-user cap on the Lite edition.
+
+The full paid product linked in the documentation is a separate download with its own commercial license. It is not included in this repository. Buying it does not change the MIT license of the public Lite files. Public facts, linked documentation and third-party names retain their owners' rights. This project does not claim affiliation with, endorsement by, or certification from Google, OpenAI, Anthropic, GitHub or Gumroad.
+
+Example businesses, search terms, figures and outcomes are synthetic demonstrations. They are not real customers, campaign results, credentials or testimonials. No personal customer data, credentials or private owner configuration is included. Linked official sources are external materials, not a bundled license to their complete contents.
