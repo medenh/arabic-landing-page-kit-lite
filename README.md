@@ -6,6 +6,8 @@ A free, editable Arabic RTL starter for service businesses. Turn a small JSON br
 
 **[Project guide (English)](https://medenh.github.io/arabic-landing-page-kit-lite/) · [Arabic demo](https://medenh.github.io/arabic-landing-page-kit-lite/demo/) · [Download free Lite (ZIP)](https://github.com/medenh/arabic-landing-page-kit-lite/archive/refs/heads/main.zip)**
 
+**For agencies and bilingual marketers:** [Choose a kit for Arabic client work](https://medenh.github.io/arabic-landing-page-kit-lite/agency.html), with free examples, language requirements and client-delivery licensing.
+
 Lite includes one responsive design, a Python generator and a fictional example. The generated page is Arabic; the four documentation languages explain the kit, rather than adding four page languages.
 
 ![Arabic desktop example](docs/images/demo-desktop.jpg)
