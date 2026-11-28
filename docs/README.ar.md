@@ -6,6 +6,8 @@
 
 نقطة بداية مجانية وقابلة للتعديل لبناء صفحة هبوط عربية لشركة خدمات. حوّل ملخصًا صغيرًا بصيغة JSON إلى صفحة ثابتة على جهازك، أو استخدم المهارة المرفقة داخل Codex أو Claude Code.
 
+**[دليل المشروع (بالإنجليزية)](https://medenh.github.io/arabic-landing-page-kit-lite/) · [العرض التجريبي بالعربية](https://medenh.github.io/arabic-landing-page-kit-lite/demo/) · [تنزيل Lite المجانية (ZIP)](https://github.com/medenh/arabic-landing-page-kit-lite/archive/refs/heads/main.zip)**
+
 تتضمن Lite تصميمًا واحدًا متجاوبًا من اليمين إلى اليسار، ومولّد Python، ومثالًا خياليًا. الصفحة الناتجة عربية؛ لغات الدليل الأربع لشرح الاستخدام، وليست أربعة قوالب بلغات مختلفة.
 
 ![مثال الصفحة العربية على الكمبيوتر](images/demo-desktop.jpg)
@@ -49,6 +51,8 @@ python3 skills/arabic-landing-page-kit-lite/scripts/build_page.py --brief skills
 | التواصل | معاينة محلية فقط | معاينة ووجهات تواصل قابلة للإعداد |
 
 [شراء Arabic Landing Page Kit الكاملة من Gumroad](https://ahmediscape.gumroad.com/l/arabic-landing-page-kit?utm_source=github&utm_medium=repository&utm_campaign=lite&utm_content=readme_ar): **49 دولارًا أمريكيًا للفرد**، لمستخدم واحد محدد، أو **149 دولارًا أمريكيًا للوكالة**، حتى خمسة مستخدمين داخليين في جهة شراء واحدة. النسختان المدفوعتان لهما الملفات الوظيفية نفسها، ويُسمح بتسليم المواقع النهائية للعملاء وفق الترخيص التجاري المرفق.
+
+**مشروع مجاني آخر:** [Google Ads Workflow Kit Lite](https://github.com/medenh/google-ads-workflow-kit-lite) مهارة للمراجعة اليدوية لعبارات البحث، مع مثال خيالي محلول.
 
 ## الترخيص
 

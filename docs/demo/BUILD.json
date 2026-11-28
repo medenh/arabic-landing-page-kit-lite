@@ -1,0 +1,12 @@
+{
+  "generator": "arabic-landing-page-kit-lite",
+  "version": "1.0.0",
+  "demo": true,
+  "contact_mode": "local-preview",
+  "contact_network_requests": false,
+  "files": [
+    "index.html",
+    "styles.css",
+    "app.js"
+  ]
+}

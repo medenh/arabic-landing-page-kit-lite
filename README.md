@@ -4,6 +4,8 @@
 
 A free, editable Arabic RTL starter for service businesses. Turn a small JSON brief into a static page on your own computer, or use the included skill with Codex or Claude Code.
 
+**[Project guide (English)](https://medenh.github.io/arabic-landing-page-kit-lite/) · [Arabic demo](https://medenh.github.io/arabic-landing-page-kit-lite/demo/) · [Download free Lite (ZIP)](https://github.com/medenh/arabic-landing-page-kit-lite/archive/refs/heads/main.zip)**
+
 Lite includes one responsive design, a Python generator and a fictional example. The generated page is Arabic; the four documentation languages explain the kit, rather than adding four page languages.
 
 ![Arabic desktop example](docs/images/demo-desktop.jpg)
@@ -43,6 +45,8 @@ Example request: “Use this skill to build an Arabic page for my service busine
 | Contact | Local preview only | Preview and configurable contact destinations |
 
 [Buy the full Arabic Landing Page Kit on Gumroad](https://ahmediscape.gumroad.com/l/arabic-landing-page-kit?utm_source=github&utm_medium=repository&utm_campaign=lite&utm_content=readme_en): **US$49 Single** for one named user, or **US$149 Agency** for up to five internal users in one purchasing organization. Both paid editions have the same functional files and allow finished client websites under their included commercial license.
+
+**Related free project:** [Google Ads Workflow Kit Lite](https://github.com/medenh/google-ads-workflow-kit-lite) is a manual search-term review skill with a fictional worked example.
 
 ## License
 

@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://medenh.github.io/arabic-landing-page-kit-lite/sitemap.xml

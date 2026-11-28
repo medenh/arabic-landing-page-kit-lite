@@ -4,6 +4,8 @@
 
 这是一个免费、可编辑的阿拉伯语 RTL 服务企业落地页起步工具。你可以在自己的电脑上，把简短的 JSON 业务说明生成静态网页，也可以通过附带的技能在 Codex 或 Claude Code 中使用它。
 
+**[项目指南（英文）](https://medenh.github.io/arabic-landing-page-kit-lite/) · [阿拉伯语演示](https://medenh.github.io/arabic-landing-page-kit-lite/demo/) · [免费下载 Lite（ZIP）](https://github.com/medenh/arabic-landing-page-kit-lite/archive/refs/heads/main.zip)**
+
 Lite 包含一个响应式设计、Python 生成器和虚构业务示例。**生成的网页仍然是阿拉伯语页面**；四种语言的文档用于介绍工具，并不代表提供四种语言的网页模板。
 
 ![阿拉伯语桌面端示例](images/demo-desktop.jpg)
@@ -43,6 +45,8 @@ python3 skills/arabic-landing-page-kit-lite/scripts/build_page.py --brief skills
 | 联系方式 | 仅本地预览 | 预览及可配置的联系目标 |
 
 [在 Gumroad 购买完整 Arabic Landing Page Kit](https://ahmediscape.gumroad.com/l/arabic-landing-page-kit?utm_source=github&utm_medium=repository&utm_campaign=lite&utm_content=readme_zh_cn)：**Single 为 49 美元**，供一名指定用户使用；**Agency 为 149 美元**，供同一个购买机构内最多五名内部用户使用。两种付费版本的功能文件相同，并可根据附带的商业许可向客户交付完成的网站。
+
+**另一个免费项目：**[Google Ads Workflow Kit Lite](https://github.com/medenh/google-ads-workflow-kit-lite) 提供手动搜索字词审核技能和虚构的完整示例。
 
 ## 许可
 
