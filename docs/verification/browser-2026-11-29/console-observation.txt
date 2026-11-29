@@ -1,0 +1,1 @@
+Chrome DevTools Console showed one message: its automatic workspace probe at http://127.0.0.1:8767/.well-known/appspecific/com.chrome.devtools.json was blocked by the page's connect-src 'none' Content Security Policy. No page code or CSP was changed to silence it. This is separate from the tested contact workflow.

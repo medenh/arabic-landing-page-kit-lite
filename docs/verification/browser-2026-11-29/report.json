@@ -1,0 +1,81 @@
+{
+  "date": "2026-11-29",
+  "recorded_at_utc": "2026-11-29T16:39:58.114450+00:00",
+  "performed_by": "Codex on behalf of medenh; no separate human review",
+  "source_revision": "d0dd891a7436abb24ff1da81c4de15ffbfd7f079",
+  "source_tree": "9a0e4f9a47e2e0ce8e7c58edcdc272a94acd4b96",
+  "source_files_verified": 14,
+  "source_files_changed": false,
+  "same_prior_brief": true,
+  "brief_sha256": "c4ec32ec2b236684c579310e42069b809378a37658747b33b3f01e402c1f434d",
+  "browser": {
+    "name": "Google Chrome",
+    "version": "158.0.8127.37",
+    "version_source": "Installed application bundle CFBundleShortVersionString",
+    "os": "macOS",
+    "profile_has_extensions": true,
+    "devtools_language": "Arabic"
+  },
+  "origin": "http://127.0.0.1:8767/",
+  "fixture": {
+    "name": "اختبار Neat Nook",
+    "service": "فرز الملفات & الأدوات",
+    "details": "أريد ترتيب ملفات Neat Nook ووضع ملصق <أرشيف> للأوراق. هذا طلب افتراضي للاختبار فقط."
+  },
+  "checks": {
+    "preview_modal_opened": true,
+    "mixed_script_preserved": true,
+    "copy_success_message_observed": true,
+    "clipboard_verified_by_native_paste_into_same_local_form": true,
+    "clipboard_roundtrip_exact_match": true,
+    "summary_characters": 181,
+    "download_completed_ui": "request-preview (1).txt, 309 bytes, Done",
+    "download_bytes": 309,
+    "download_utf8_bom": true,
+    "download_matches_copied_text": true,
+    "download_sha256": "1f3d0fbfc1c263d23ce39f50c23d89acb7f9e3d40c98fb57e0cdbad3fe346281"
+  },
+  "network": {
+    "method": "Native Chrome DevTools Network panel, All request types, empty text filter, recording on, no throttling; load traffic cleared before form entry.",
+    "load_observation": {
+      "entries_on_observed_reload": 11,
+      "localhost_document_css_js_entries": 3,
+      "chrome_extension_entries": 8,
+      "first_navigation_favicon": {
+        "method": "GET",
+        "status": 404,
+        "scope": "outside interaction capture"
+      }
+    },
+    "interaction_scope": [
+      "field entry",
+      "preview",
+      "copy",
+      "local blob download"
+    ],
+    "interaction_visible_requests": 0,
+    "native_har_export": "interaction.har",
+    "har_entries": 0,
+    "har_export_not_synthesized": true,
+    "console_note": "Chrome automatic workspace discovery probe to /.well-known/appspecific/com.chrome.devtools.json was blocked by connect-src none. No CSP or application change was made."
+  },
+  "dom_check_file": "rtl-dom-check.json",
+  "limits": [
+    "One Chrome build/profile and one fictional brief; not cross-browser, installed-skill discovery, accessibility certification, security audit or production/business evidence.",
+    "Existing productivity extensions were present; no claim that the entire browser made no network requests.",
+    "Clipboard API read helper did not yield text; clipboard content was instead verified by actual native paste into the same local form and exact comparison.",
+    "No receiving server, backend or genuine lead delivery was tested."
+  ],
+  "public_evidence_files": [
+    "README.md",
+    "report.json",
+    "brief.json",
+    "source-verification.json",
+    "rtl-dom-check.json",
+    "interaction.har",
+    "downloaded-request-preview.txt",
+    "copied-summary.txt",
+    "console-observation.txt",
+    "02-copy-network.jpg"
+  ]
+}

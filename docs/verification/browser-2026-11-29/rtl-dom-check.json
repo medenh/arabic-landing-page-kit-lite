@@ -1,0 +1,14 @@
+{
+  "dir": "rtl",
+  "documentScrollWidth": 1512,
+  "lang": "ar",
+  "latin": [
+    {
+      "dir": "",
+      "text": "Neat Nook",
+      "unicodeBidi": "isolate"
+    }
+  ],
+  "text": "ركن مرتبNeat Nook",
+  "viewportWidth": 1512
+}

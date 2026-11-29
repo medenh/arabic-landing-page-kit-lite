@@ -1,0 +1,78 @@
+{
+  "commit": "d0dd891a7436abb24ff1da81c4de15ffbfd7f079",
+  "tree": "9a0e4f9a47e2e0ce8e7c58edcdc272a94acd4b96",
+  "files": [
+    {
+      "path": "LICENSE",
+      "git_blob_sha": "03190cee08a4a9ca2f2190517373ffa11c42ba73",
+      "sha256": "cd3297420576c51aa4cbd9bf66070aef1c1b802772baae1dfbc92fa23b10692e"
+    },
+    {
+      "path": "NOTICE.txt",
+      "git_blob_sha": "574c6c55440d282be48e578de55a1279d04841fb",
+      "sha256": "57592f606d3f94eec1c4f928757179927e44477232477a296d2e85ea9540beb9"
+    },
+    {
+      "path": "skills/arabic-landing-page-kit-lite/SKILL.md",
+      "git_blob_sha": "b0e4625a4b7ae18754af7248933ddfaaedd053b6",
+      "sha256": "fedb6d60a72b33c1627cc480b9664d8d03b95fd1899b4e733e6271b2463020c8"
+    },
+    {
+      "path": "skills/arabic-landing-page-kit-lite/agents/openai.yaml",
+      "git_blob_sha": "00f5b3a6540131520c00000ce37ca4d96520e9b3",
+      "sha256": "321fac93c8abf978f373530a30ca4fc28575bbbcba6efdaa878fe3920d5ea1e2"
+    },
+    {
+      "path": "skills/arabic-landing-page-kit-lite/assets/app.js",
+      "git_blob_sha": "b936866350d23bea141fbc1f774a3ce550f02e7e",
+      "sha256": "43c61aadd2b057048d200867c7729bc0db2c567a916c763455e9e9d84219eefe"
+    },
+    {
+      "path": "skills/arabic-landing-page-kit-lite/assets/index.html",
+      "git_blob_sha": "0c540a6ebb823149fa88bc8439e6a2f0ccdd7c22",
+      "sha256": "4945617c1cf72cdb29b44508a3544354392e6b0e67490982d4e12e0c11a1c42f"
+    },
+    {
+      "path": "skills/arabic-landing-page-kit-lite/assets/styles.css",
+      "git_blob_sha": "018235aef9e494ad8372c1b512103d79eb21d651",
+      "sha256": "8bcc4c8090f7d8accd74fb98fb0be02894e4075368c2c5d7a60444ea4f06fcf4"
+    },
+    {
+      "path": "skills/arabic-landing-page-kit-lite/examples/brief.json",
+      "git_blob_sha": "5f25419d1a4587657d7decbd8e8842438e85275c",
+      "sha256": "3b5b37ba995668b929e668eca700d7adffb47d707ee80c7c2cc0eb0d1bd239c0"
+    },
+    {
+      "path": "skills/arabic-landing-page-kit-lite/examples/ready-site/BUILD.json",
+      "git_blob_sha": "c966803392619243607a1440c6aac01f66a7f5c8",
+      "sha256": "c34f2ee9a32f110910182f2d8a4ca194a7ece172100f13767380b1167d4a9cc2"
+    },
+    {
+      "path": "skills/arabic-landing-page-kit-lite/examples/ready-site/app.js",
+      "git_blob_sha": "b936866350d23bea141fbc1f774a3ce550f02e7e",
+      "sha256": "43c61aadd2b057048d200867c7729bc0db2c567a916c763455e9e9d84219eefe"
+    },
+    {
+      "path": "skills/arabic-landing-page-kit-lite/examples/ready-site/index.html",
+      "git_blob_sha": "b51e83e0c5b5c5befc1099f3afd748214d0b2992",
+      "sha256": "8c494f6b9f554bb395aaa20b7348a8f66640015b6f6631a3822bcd52f95ec2f7"
+    },
+    {
+      "path": "skills/arabic-landing-page-kit-lite/examples/ready-site/styles.css",
+      "git_blob_sha": "018235aef9e494ad8372c1b512103d79eb21d651",
+      "sha256": "8bcc4c8090f7d8accd74fb98fb0be02894e4075368c2c5d7a60444ea4f06fcf4"
+    },
+    {
+      "path": "skills/arabic-landing-page-kit-lite/references/brief-contract.md",
+      "git_blob_sha": "e2c1ab414d436ec4890952f562373eddeb01ae04",
+      "sha256": "28c6d9b24c0456a1c28a9f5b427f4d15054625dd83b4e26f3c73fa32ef08ebde"
+    },
+    {
+      "path": "skills/arabic-landing-page-kit-lite/scripts/build_page.py",
+      "git_blob_sha": "a5cb926cfdab8aa8c4c1e7ab9b99ab3e6cf3382c",
+      "sha256": "98c3f0611fe1df3cd0238c385520aa6fda8fe6de66def42cdd7b8d71d0a97a6f"
+    }
+  ],
+  "brief_sha256": "c4ec32ec2b236684c579310e42069b809378a37658747b33b3f01e402c1f434d",
+  "original_brief_unchanged": true
+}
