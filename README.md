@@ -50,6 +50,12 @@ Example request: “Use this skill to build an Arabic page for my service busine
 
 **Related free project:** [Google Ads Workflow Kit Lite](https://github.com/medenh/google-ads-workflow-kit-lite) is a manual search-term review skill with a fictional worked example.
 
+## Full kit: choose your checkout
+
+The full **Arabic Landing Page Kit** is available on [Payhip](https://payhip.com/b/ADKq8?utm_source=github&utm_medium=repository&utm_campaign=agency_handoffs_dec2026) or [Gumroad](https://ahmediscape.gumroad.com/l/arabic-landing-page-kit?utm_source=github&utm_medium=repository&utm_campaign=agency_handoffs_dec2026). Both offer **US$49 Single** (one named user) and **US$149 Agency / Team** (up to five internal users in one organization), before any applicable checkout taxes.
+
+The same functional kit is included in both tiers; the license covers finished client deliverables, not redistribution of the reusable library. **The full kit's core instructions and references are mainly Arabic.** The English Lite example lets you inspect the approach before deciding whether the broader library fits your work. AI-host access is separate.
+
 ## License
 
 This Lite repository is [MIT licensed](LICENSE), including commercial reuse with the required notice. The full paid kit has its own commercial license; buying it is optional. Neither edition includes hosting, a domain, an AI subscription or a promise of business results. Review your actual content and contact setup before publishing a customer site.
